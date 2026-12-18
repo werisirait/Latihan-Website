@@ -1,0 +1,12 @@
+#kalkulator {
+  max-width: 480px;
+  margin: 20px auto;
+  padding: 0 16px;
+}
+
+#hasil {
+  background-color: #fff8e1;
+  border-left: 4px solid #f9a825;
+  padding: 12px;
+  white-space: pre-line; /* agar \n tampil sebagai baris baru */
+}

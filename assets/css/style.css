@@ -1,0 +1,379 @@
+/*=== 1. Reset dan Font === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family:
+    -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica", Arial,
+    sans-serif;
+  background-color: #faf8f5;
+  color: #2b1d16;
+  line-height: 1.6;
+}
+/*=== 2. Navigasi === */
+#navbar {
+  background-color: #ffffff;
+  border-bottom: 1px solid #f0e6dc;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+/* wadah navigasi */
+.wadah-navigasi {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 16px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+/* Logo Merek */
+.logo-merek {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  text-decoration: none;
+  color: #3e2723;
+  font-weight: 800;
+  font-size: 1.25rem;
+}
+.logo-merek img {
+  width: 26px;
+  height: auto;
+}
+/*-- Menu Navigasi*/
+.menu-navigasi {
+  display: none;
+  gap: 24px;
+}
+.menu-navigasi a {
+  text-decoration: none;
+  color: #6d4c41;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+.menu-navigasi a:hover {
+  color: #e65100;
+}
+.aksi-navigasi {
+  display: flex;
+  align-items: center;
+}
+.tombol-garis {
+  text-decoration: none;
+  padding: 8px 22px;
+  border: 1.5px solid #e65100;
+  border-radius: 999px;
+  color: #e65100;
+  font-weight: 600;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+}
+.tombol-garis:hover {
+  background-color: #e65100;
+  color: #ffffff;
+}
+/*===== 3.Bagian utama dan Header ====*/
+.bagian-utama {
+  background-color: #faede0;
+  padding: 50px 20px;
+}
+.wadah-utama {
+  max-width: 1100px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 36px;
+}
+.teks-utama {
+  text-align: center;
+}
+.teks-utama h1 {
+  font-size: 2.1rem;
+  font-weight: 800;
+  color: #3e2723;
+  line-height: 1.25;
+  margin-bottom: 16px;
+}
+.teks-utama p {
+  font-size: 1.05rem;
+  color: #5d4037;
+  margin-bottom: 24px;
+  max-width: 480;
+  margin-left: auto;
+  margin-right: auto;
+}
+.aksi-utama {
+  margin-bottom: 12px;
+}
+.tombol-oranye {
+  display: inline-block;
+  background-color: #e65100;
+  color: #ffffff;
+  text-decoration: none;
+  padding: 14px 32px;
+  border-radius: 8px;
+  font-weight: bold;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(230, 81, 0, 0.3);
+  transition:
+    background 0.2s,
+    transform 0.1s;
+}
+.tombol-oranye:hover {
+  background-color: #bf360c;
+  transform: translateY(-2px);
+}
+.teks-tambahan {
+  font-size: 0.85rem;
+  color: #8d6e63;
+}
+.gambar-utama {
+  width: 100%;
+  max-width: 440px;
+}
+.kartu-gambar {
+  background-color: #dfc29f;
+  padding: 12px;
+  border-radius: 20px;
+  box-shadow: 0 8px 24px rgba(62, 39, 35, 0.08);
+}
+.kartu-gambar img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 14px;
+  display: block;
+}
+/*=== 4. Konten Utama & Keunggulan ==*/
+/*Wadah Bagian*/
+.wadah-bagian {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 60px 20px;
+}
+/*latar hangat*/
+.latar-hangat {
+  background-color: #f5ebe0;
+}
+/*Judul Bagian*/
+.judul-bagian {
+  text-align: center;
+  font-size: 1.8rem;
+  font-weight: 800;
+  color: #3e2723;
+  margin-bottom: 40px;
+}
+/*Grid Kartu*/
+.grid-kartu-3 {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+}
+/*kartu-keunggulan*/
+.kartu-keunggulan {
+  background-color: #faede0;
+  padding: 32px 24px;
+  border-radius: 16px;
+  text-align: center;
+  flex: 1 1 260px;
+  max-width: 320px;
+  box-shadow: 0 4px 12px rgba(62, 39, 35, 0.04);
+}
+/*ikon-keunggulan*/
+.ikon-keunggulan {
+  width: 54px;
+  height: 54px;
+  background-color: #e65100;
+  color: #ffffff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.4rem;
+  margin: 0 auto 18px auto;
+}
+.ikon-keunggulan h3 {
+  font-size: 1.15rem;
+  color: #3e2723;
+  margin-bottom: 8px;
+}
+.ikon-keunggulan p {
+  font-size: 0.9rem;
+  color: #6d4c41;
+}
+/*=== 5. Katalog Produk ===*/
+/*grid-produk*/
+.grid-produk {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+}
+/*kartu-produk*/
+.kartu-produk {
+  background-color: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  flex: 1 1 260px;
+  max-width: 310px;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+  position: relative;
+}
+/*Produk Unggulan*/
+.kartu-produk-unggulan {
+  border: 2px solid #e65100;
+}
+/*pita-label*/
+.pita-label {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  background-color: #e65100;
+  color: #ffffff;
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 99px;
+}
+/*gambar produk*/
+.kartu-produk img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+  background-color: #ffffff;
+  padding: 12px;
+}
+/*Informasi Produk*/
+.info-produk {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+.info-produk h3 {
+  font-size: 1.2rem;
+  color: #3e2723;
+  margin-bottom: 6px;
+}
+/*deskripsi*/
+.info-produk .deskripsi {
+  font-size: 0.88rem;
+  color: #795548;
+  margin-bottom: 16px;
+  flex-grow: 1;
+}
+/*harga*/
+.info-produk .harga {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #e65100;
+  margin-bottom: 16px;
+}
+/*Tombol Pesan*/
+.tombol-pesan {
+  display: block;
+  text-align: center;
+  background-color: #faede0;
+  text-decoration: none;
+  padding: 10px;
+  border-radius: 6px;
+  font-weight: 700;
+  font-size: 0.9rem;
+  transition: 0.2s;
+}
+.tombol-pesan:hover {
+  background-color: #e8d5c4;
+}
+/*Tombol Penuh*/
+.tombol-penuh {
+  width: 100%;
+  text-align: center;
+  padding: 10px;
+}
+/*=== 6. Testimoni ===*/
+.kartu-testimoni {
+  background-color: #ffffff;
+  border: 1px solid #ebdcd0;
+  border-radius: 16px;
+  padding: 24px;
+  flex: 1 1 320px;
+  max-width: 440px;
+  box-shadow: 0 4px 12px rgb(62, 39, 35, 0.04);
+}
+.profil-pelanggan {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.lingkaran-avatar {
+  width: 46px;
+  height: 46px;
+  background-color: #dfc29f;
+  border-radius: 50%;
+}
+/*Nama Pelanggan*/
+.profil-pelanggan h4 {
+  font-size: 1rem;
+  color: #3e2723;
+}
+.peran-pelanggan {
+  font-size: 0.8rem;
+  color: #8d6e63;
+}
+.kutipan {
+  font-style: italic;
+  font-size: 0.95rem;
+  color: #4e342e;
+}
+/*===7.formulir Promo===*/
+.banner-promo {
+  background-color: #382216;
+  color: #ffffff;
+  padding: 60px 20px;
+}
+.kotak-promo {
+  max-width: 580px;
+  margin: 0 auto;
+  text-align: center;
+}
+.kotak-promo h2 {
+  font-size: 1.8rem;
+  margin-bottom: 24px;
+}
+.formulir-promo {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.baris-input {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.baris-input input{
+  width: 100%;
+  padding: 14px 18px;
+  border-radius: 8px;
+  border: none;
+  font-size: 0.95rem;
+  outline: none;
+}
+.tombol-kirim{
+  width: 100%;
+  padding: 14px;
+}
